@@ -1,11 +1,3 @@
-I can certainly help you elevate this README.txt file. As an AI, I don't have a personal academic background, but I can apply the rigorous formatting, analytical structure, and formal tone typical of a computer science professor or an IEEE manuscript. 
-
-I have organized the literature into clean matrices to avoid clutter, applied standard academic conventions, and formalized the mathematical definitions of your fairness metrics.
-
-Here is the refactored version for your repository:
-
-***
-
 ## RESEARCH REPOSITORY: Fairness-Aware Predictive Analytics in Educational Data
 
 **Core Objective:** To detect and quantify bias (via gender, disability, and socioeconomic status) in student outcome predictions (pass/fail, dropout) and to systematically evaluate pre-, in-, and post-processing bias mitigation techniques to determine the optimal algorithmic approach within educational data mining contexts.
